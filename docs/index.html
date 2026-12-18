@@ -39,15 +39,21 @@
       display: flex;
       flex-direction: column;
       gap: 0.75rem;
-      align-items: center;
+      width: 32rem;
+      max-width: calc(100vw - 2rem);
+      margin: 0 auto;
     }
 
     a {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      text-align: left;
       color: #58a6ff;
       text-decoration: none;
       font-size: 0.95rem;
       border: 1px solid #30363d;
-      padding: 0.5rem 1.2rem;
+      padding: 0.5rem 0.8rem;
       border-radius: 6px;
       transition: border-color 0.2s, color 0.2s;
     }
@@ -55,6 +61,11 @@
     a:hover {
       border-color: #58a6ff;
       color: #79c0ff;
+    }
+
+    a img {
+      flex: none;
+      border-radius: 7px;
     }
 
     .logo-bottom {
@@ -72,9 +83,10 @@
     <h1>Ninjadini</h1>
     <h2>Hypsibius "Ninja" Dujardini</h2>
     <div class="links">
-      <a href="https://ninjadini.github.io/njconsole/"><b>NjConsole</b> • Ninjadini Debug Console</a>
-      <a href="https://github.com/Ninjadini/Neuro"><b>Neuro</b> • Open-source Unity data serialization & management</a>
-      <a href="https://www.youtube.com/@NinjadiniDev"><b>@NinjadiniDev</b> • YouTube Channel</a>
+      <a href="https://holdthenightgame.com/"><img src="images/icon-holdthenight.png" width="32" height="32" alt=""><span><b>Hold the Night</b> • Roguelite maze tower defense game</span></a>
+      <a href="https://assetstore.unity.com/packages/tools/gui/njconsole-advanced-logger-inspector-commands-for-in-game-editor--319982"><img src="images/icon-njconsole.svg" width="32" height="32" alt=""><span><b>NjConsole</b> • Ninjadini Debug Console</span></a>
+      <a href="https://github.com/Ninjadini/Neuro"><img src="images/icon-neuro.svg" width="32" height="32" alt=""><span><b>Neuro</b> • Open-source Unity data serialization & management</span></a>
+      <a href="https://www.youtube.com/@NinjadiniDev"><img src="images/icon-youtube.svg" width="32" height="32" alt=""><span><b>@NinjadiniDev</b> • YouTube Channel</span></a>
     </div>
   </div>
   <img class="logo-bottom" src="images/dini-masked.png" width="80" height="65">
